@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "cloudposse/github-action-major-release-tagger",
+    "synced_tag": "2.0.0",
+    "synced_commit": "853c309982b8cd78c46a4cdc17cca6720d52541a",
+    "archived": false
+  }
+}
